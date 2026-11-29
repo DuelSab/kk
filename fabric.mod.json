@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "kingmc_basehunter",
+  "version": "${version}",
+  "name": "KingMC BaseHunter",
+  "description": "Client-side scanner for visible storage and amethyst blocks in loaded chunks.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["vn.kingmc.basehunter.BaseHunterClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
