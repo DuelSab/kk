@@ -117,5 +117,5 @@ public final class BaseHunterClient implements ClientModInitializer {
         }
     }
 
-    private record Result(String type, BlockPos pos, long distanceSquared) {}
+private record Result(String type, BlockPos pos, double distanceSquared) {}
 }
