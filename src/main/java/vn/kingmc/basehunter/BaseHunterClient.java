@@ -94,7 +94,7 @@ public final class BaseHunterClient implements ClientModInitializer {
             }
         }
 
-        results.sort(Comparator.comparingLong(Result::distanceSquared));
+        results.sort(Comparator.comparingDouble(Result::distanceSquared));
         client.player.sendMessage(Text.literal(
             "§6[BaseHunter] §fTìm thấy §e" + results.size()
             + " §fkết quả trong dữ liệu client đã tải."
